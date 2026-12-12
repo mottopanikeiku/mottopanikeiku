@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="616" height="290" viewBox="0 0 616 290" role="img" aria-labelledby="title description">
+  <title id="title">One checkpoint pair, two directions</title>
+  <desc id="description">Qwen2.5-7B on 779 matched TruthfulQA items. Instruct minus base expected calibration error in percentage points. Full answer text: −7.0 [−10.0, −4.2]. A/B labels: +7.2 [+4.0, +9.7]. Brackets are paired 95% bootstrap intervals.</desc>
+  <!-- tithe/results/reanalysis/candidate_control.csv · shared_plain_ab_label · x = 308 + 23 points per percentage point -->
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#f6f4ed;font-size:21px}
+    .caption{font-size:18px;fill:#bbcad0}.value{font-size:32px;font-weight:700}
+    .negative{fill:#89ebd4}.positive{fill:#ffc083}
+  </style>
+  <rect width="616" height="290" rx="12" fill="#11242d"/>
+  <g text-anchor="middle">
+    <text x="308" y="33">Change in expected calibration error</text>
+    <text class="caption" x="308" y="58">Instruct − base · percentage points</text>
+  </g>
+  <path d="M78 82V208M193 82V208M423 82V208M538 82V208" stroke="#455e66" stroke-dasharray="3 6"/>
+  <path d="M308 77V209" stroke="#a7b8bf" stroke-width="2"/>
+  <path d="M78 112H211.4M78 101V123M211.4 101V123" stroke="#89ebd4" stroke-width="4"/>
+  <circle cx="147" cy="112" r="10" fill="#89ebd4" stroke="#11242d" stroke-width="3"/>
+  <text class="negative value" x="294" y="122" text-anchor="end">−7.0</text>
+  <text x="332" y="119">Full answer text</text>
+  <text x="284" y="186" text-anchor="end">A/B labels</text>
+  <text class="positive value" x="322" y="189">+7.2</text>
+  <path d="M400 179H531.1M400 168V190M531.1 168V190" stroke="#ffc083" stroke-width="4"/>
+  <path d="M473.6 165L487.6 179L473.6 193L459.6 179Z" fill="#ffc083" stroke="#11242d" stroke-width="3"/>
+  <g text-anchor="middle">
+    <text x="78" y="233">−10</text><text x="193" y="233">−5</text><text x="308" y="233">0</text><text x="423" y="233">+5</text><text x="538" y="233">+10</text>
+    <text class="caption" x="308" y="270">Lower is better · bars show paired 95% bootstrap intervals</text>
+  </g>
+</svg>
